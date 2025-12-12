@@ -1,0 +1,6 @@
+<Solution>  
+  <Project Path="PayerEDI.TAS.Deidentify.Host/PayerEDI.TAS.Deidentify.Host.csproj" />
+  <Project Path="PayerEDI.TAS.Deidentify.Tests/PayerEDI.TAS.Deidentify.Tests.csproj" />
+  <Project Path="PayerEDI.TAS.Deidentify/PayerEDI.TAS.Deidentify.csproj" />
+  <Project Path="PayerEDI.TAS.Deidentify.FileGeneration/PayerEDI.TAS.Deidentify.FileGeneration.csproj" />
+</Solution>

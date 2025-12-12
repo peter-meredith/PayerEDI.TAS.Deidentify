@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>PayerEDI.TAS.Deidentify.Host</RootNamespace>
+    <UserSecretsId>144bb032-e70c-4320-b490-eca1bf97972b</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PayerEDI.TAS.Deidentify\PayerEDI.TAS.Deidentify.csproj" />
+    <ProjectReference Include="..\PayerEDI.TAS.Deidentify.FileGeneration\PayerEDI.TAS.Deidentify.FileGeneration.csproj" />
+  </ItemGroup>
+
+</Project>
